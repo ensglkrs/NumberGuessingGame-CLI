@@ -1,0 +1,14 @@
+C:\Users\enes.gulkurusu\source\repos\NumberGuessingGame-CLI\NumberGuessingGame-CLI\obj\Debug\net8.0\NumberGuessingGame-CLI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\enes.gulkurusu\source\repos\NumberGuessingGame-CLI\NumberGuessingGame-CLI\obj\Debug\net8.0\NumberGuessingGame-CLI.AssemblyInfoInputs.cache
+C:\Users\enes.gulkurusu\source\repos\NumberGuessingGame-CLI\NumberGuessingGame-CLI\obj\Debug\net8.0\NumberGuessingGame-CLI.AssemblyInfo.cs
+C:\Users\enes.gulkurusu\source\repos\NumberGuessingGame-CLI\NumberGuessingGame-CLI\obj\Debug\net8.0\NumberGuessingGame-CLI.csproj.CoreCompileInputs.cache
+C:\Users\enes.gulkurusu\source\repos\NumberGuessingGame-CLI\NumberGuessingGame-CLI\bin\Debug\net8.0\NumberGuessingGame-CLI.exe
+C:\Users\enes.gulkurusu\source\repos\NumberGuessingGame-CLI\NumberGuessingGame-CLI\bin\Debug\net8.0\NumberGuessingGame-CLI.deps.json
+C:\Users\enes.gulkurusu\source\repos\NumberGuessingGame-CLI\NumberGuessingGame-CLI\bin\Debug\net8.0\NumberGuessingGame-CLI.runtimeconfig.json
+C:\Users\enes.gulkurusu\source\repos\NumberGuessingGame-CLI\NumberGuessingGame-CLI\bin\Debug\net8.0\NumberGuessingGame-CLI.dll
+C:\Users\enes.gulkurusu\source\repos\NumberGuessingGame-CLI\NumberGuessingGame-CLI\bin\Debug\net8.0\NumberGuessingGame-CLI.pdb
+C:\Users\enes.gulkurusu\source\repos\NumberGuessingGame-CLI\NumberGuessingGame-CLI\obj\Debug\net8.0\NumberGuessingGame-CLI.dll
+C:\Users\enes.gulkurusu\source\repos\NumberGuessingGame-CLI\NumberGuessingGame-CLI\obj\Debug\net8.0\refint\NumberGuessingGame-CLI.dll
+C:\Users\enes.gulkurusu\source\repos\NumberGuessingGame-CLI\NumberGuessingGame-CLI\obj\Debug\net8.0\NumberGuessingGame-CLI.pdb
+C:\Users\enes.gulkurusu\source\repos\NumberGuessingGame-CLI\NumberGuessingGame-CLI\obj\Debug\net8.0\NumberGuessingGame-CLI.genruntimeconfig.cache
+C:\Users\enes.gulkurusu\source\repos\NumberGuessingGame-CLI\NumberGuessingGame-CLI\obj\Debug\net8.0\ref\NumberGuessingGame-CLI.dll
